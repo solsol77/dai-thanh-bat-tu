@@ -1,0 +1,14 @@
+{
+  "name": "Đại Thánh Bất Tử",
+  "short_name": "Đại Thánh",
+  "description": "Game phiêu lưu 3D Tây Du Ký và học tiếng Anh cho trẻ em",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#88c9a1",
+  "theme_color": "#88c9a1",
+  "icons": [
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
